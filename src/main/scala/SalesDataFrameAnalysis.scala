@@ -1,8 +1,10 @@
+
 import org.apache.spark.sql.SparkSession
 import org.apache.spark.sql.functions._
 import org.apache.spark.storage.StorageLevel
 
 object SalesDataFrameAnalysis {
+
   def main(args: Array[String]): Unit = {
 
     val spark = SparkSession.builder()
@@ -31,6 +33,7 @@ object SalesDataFrameAnalysis {
       val missing = salesDF.filter(
         col(c).isNull || trim(col(c).cast("string")) === ""
       ).count()
+
       println(s"$c : $missing")
     }
 
@@ -47,38 +50,58 @@ object SalesDataFrameAnalysis {
     println("\n5. CLEANED RECORDS")
     println(cleanedDF.count())
 
-    println("\n6. TOTAL REVENUE")
+    println("\n6. TRANSACTION-WISE TOTAL SALES")
+    val transactionDF = cleanedDF
+      .groupBy("Order ID")
+      .agg(
+        sum("Sales").alias("Total Sales USD")
+      )
+
+    transactionDF.show(10, false)
+
+    println("\n7. TOTAL REVENUE")
     cleanedDF.agg(
       count("*").alias("Transactions"),
-      sum("Sales").alias("Revenue"),
-      avg("Sales").alias("Average Sales")
+      sum("Sales").alias("Revenue USD"),
+      avg("Sales").alias("Average Sales USD")
     ).show(false)
 
-    println("\n7. CATEGORY-WISE REVENUE")
+    println("\n8. CATEGORY-WISE REVENUE")
     cleanedDF.groupBy("Category")
-      .agg(sum("Sales").alias("Revenue"))
-      .orderBy(desc("Revenue"))
+      .agg(sum("Sales").alias("Revenue USD"))
+      .orderBy(desc("Revenue USD"))
       .show(false)
 
-    println("\n8. TOP 5 PRODUCTS")
+    println("\n9. TOP 5 PRODUCTS")
     cleanedDF.groupBy("Product Name")
-      .agg(sum("Sales").alias("Revenue"))
-      .orderBy(desc("Revenue"))
+      .agg(sum("Sales").alias("Revenue USD"))
+      .orderBy(desc("Revenue USD"))
       .limit(5)
       .show(false)
 
-    println("\n9. STATE-WISE REVENUE")
+    println("\n10. STATE-WISE REVENUE")
     cleanedDF.groupBy("State")
-      .agg(sum("Sales").alias("Revenue"))
-      .orderBy(desc("Revenue"))
+      .agg(sum("Sales").alias("Revenue USD"))
+      .orderBy(desc("Revenue USD"))
       .show(10, false)
 
-    println("\n10. TRANSACTIONS ABOVE $1000")
-    cleanedDF.filter(col("Sales") > 1000)
-      .select("Order ID", "Product Name", "State", "Sales")
-      .show(10, false)
+    println("\n11. TRANSACTIONS ABOVE INR 10,000")
 
-    println("\n11. RDD VS DATAFRAME")
+    // Approximate USD to INR conversion rate
+    val usdToInr = 92.9955
+
+    val highValueTransactions = transactionDF
+      .withColumn(
+        "Total Sales INR",
+        col("Total Sales USD") * usdToInr
+      )
+      .filter(col("Total Sales INR") > 10000)
+      .orderBy(desc("Total Sales INR"))
+
+    highValueTransactions.show(10, false)
+
+    println("\n12. RDD VS DATAFRAME")
+
     val startRDD = System.nanoTime()
     val rddCount = cleanedDF.rdd.count()
     val rddTime = (System.nanoTime() - startRDD) / 1e6
@@ -90,19 +113,20 @@ object SalesDataFrameAnalysis {
     println(s"RDD count: $rddCount, Time: $rddTime ms")
     println(s"DataFrame count: $dfCount, Time: $dfTime ms")
 
-    println("\n12. EXECUTION PLAN")
+    println("\n13. EXECUTION PLAN")
     cleanedDF.groupBy("Category")
       .agg(sum("Sales"))
       .explain(true)
 
-    println("\n13. RDD LINEAGE")
+    println("\n14. RDD LINEAGE")
     println(cleanedDF.rdd.toDebugString)
 
-  println("\nANALYSIS COMPLETED")
-println("Spark UI available for 2 minutes...")
-Thread.sleep(300000)
+    println("\nANALYSIS COMPLETED")
+    println("Spark UI available for 5 minutes...")
 
-cleanedDF.unpersist()
-spark.stop()
+    Thread.sleep(300000)
+
+    cleanedDF.unpersist()
+    spark.stop()
   }
 }
