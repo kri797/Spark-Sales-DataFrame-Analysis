@@ -1,0 +1,301 @@
+TransactionID,ProductName,Category,StoreLocation,QuantitySold,UnitPrice,TransactionDate
+T0001,Smartphone,Electronics,Mumbai,3,18000,2026-05-06
+T0002,Basmati Rice 5kg,Groceries,Chennai,2,650,2026-10-30
+T0003,Smartphone,Electronics,Mumbai,1,18000,2026-04-22
+T0004,Tablet,Electronics,Chennai,2,24000,2026-10-07
+T0005,Sugar 5kg,Groceries,Mumbai,5,250,2026-01-04
+T0006,Water Bottle,Home & Kitchen,Mumbai,5,350,2026-03-21
+T0007,Jeans,Clothing,Delhi,2,1800,2026-07-14
+T0008,Jacket,Clothing,Faridabad,5,3200,2026-01-23
+T0009,Mixer Grinder,Home & Kitchen,Kolkata,7,3800,2026-02-10
+T0010,Jacket,Clothing,Delhi,4,3200,2026-02-05
+T0011,Tea Powder 1kg,Groceries,,2,450,2026-04-30
+T0012,Water Bottle,Home & Kitchen,Mumbai,8,350,2026-07-06
+T0013,Jacket,Clothing,Faridabad,4,3200,2026-05-17
+T0014,Tablet,Electronics,Faridabad,2,24000,2026-10-01
+T0015,Cooking Oil 5L,Groceries,Bengaluru,8,900,2026-07-14
+T0016,Tea Powder 1kg,Groceries,Delhi,1,450,2026-04-28
+T0017,Kurta,Clothing,Mumbai,5,1400,2026-02-03
+T0018,T-Shirt,Clothing,Faridabad,8,600,2026-07-22
+T0019,Pressure Cooker,Home & Kitchen,Mumbai,5,1900,2026-03-13
+T0020,Kurta,Clothing,Mumbai,7,1400,2026-07-05
+T0021,Sugar 5kg,Groceries,Delhi,2,250,2026-01-25
+T0022,Cooking Oil 5L,Groceries,Delhi,7,900,2026-11-02
+T0023,Bedsheet Set,Home & Kitchen,Bengaluru,8,1600,2026-09-28
+T0024,Smartphone,Electronics,Delhi,3,18000,2026-06-24
+T0025,Kurta,Clothing,Delhi,3,1400,2026-08-21
+T0026,T-Shirt,Clothing,Bengaluru,2,600,2026-11-17
+T0027,Cooking Oil 5L,Groceries,Kolkata,6,900,2026-03-24
+T0028,Tablet,Electronics,Delhi,3,24000,2026-09-08
+T0029,Headphones,Electronics,Delhi,3,2500,2026-05-03
+T0030,Basmati Rice 5kg,Groceries,Delhi,2,650,2026-09-06
+T0031,Cooking Oil 5L,Groceries,Mumbai,8,900,2026-10-09
+T0032,Kurta,Clothing,Faridabad,4,1400,2026-10-04
+T0033,Tea Powder 1kg,Groceries,Chennai,7,450,2026-07-11
+T0034,Mixer Grinder,Home & Kitchen,Delhi,4,3800,2026-04-26
+T0035,Jeans,Clothing,Mumbai,4,1800,2026-10-29
+T0036,Smartphone,Electronics,Delhi,1,18000,2026-04-28
+T0037,Headphones,Electronics,Mumbai,1,2500,2026-09-21
+T0038,Kurta,Clothing,Mumbai,4,1400,2026-10-04
+T0039,Pressure Cooker,Home & Kitchen,Mumbai,8,1900,2026-07-28
+T0040,Smartphone,Electronics,Chennai,4,18000,2026-07-01
+T0041,Bedsheet Set,Home & Kitchen,Delhi,1,1600,2026-02-20
+T0042,Water Bottle,Home & Kitchen,Mumbai,2,350,2026-05-08
+T0043,Sugar 5kg,Groceries,Mumbai,3,250,2026-08-05
+T0044,Kurta,Clothing,Chennai,4,1400,2026-02-08
+T0045,Smartphone,Electronics,Mumbai,1,18000,2026-02-17
+T0046,Sugar 5kg,Groceries,Mumbai,,250,2026-09-04
+T0047,Mixer Grinder,Home & Kitchen,Delhi,3,3800,2026-07-14
+T0048,Water Bottle,Home & Kitchen,Chennai,8,350,2026-05-27
+T0049,Pressure Cooker,Home & Kitchen,Mumbai,4,1900,2026-06-01
+T0050,Tablet,Electronics,Delhi,1,24000,2026-06-10
+T0051,Tablet,Electronics,Kolkata,4,24000,2026-09-15
+T0052,Basmati Rice 5kg,Groceries,Delhi,2,650,2026-04-06
+T0053,Laptop,Electronics,Kolkata,4,52000,2026-03-03
+T0054,Basmati Rice 5kg,Groceries,Faridabad,2,650,2026-08-03
+T0055,Jacket,Clothing,Mumbai,4,3200,2026-06-10
+T0056,Kurta,Clothing,Chennai,3,1400,2026-06-03
+T0057,Jeans,Clothing,Kolkata,1,1800,2026-08-23
+T0058,Smartphone,Electronics,Bengaluru,2,18000,2026-09-17
+T0059,Tea Powder 1kg,Groceries,Bengaluru,2,450,2026-05-06
+T0060,T-Shirt,Clothing,Faridabad,8,600,2026-10-06
+T0061,Jeans,Clothing,Mumbai,5,1800,2026-02-23
+T0062,Jeans,Clothing,Mumbai,2,1800,2026-10-11
+T0063,Jacket,Clothing,Mumbai,4,3200,2026-06-25
+T0064,Kurta,Clothing,Delhi,5,1400,2026-01-27
+T0065,Water Bottle,Home & Kitchen,Bengaluru,1,350,2026-01-02
+T0066,Tea Powder 1kg,Groceries,Kolkata,3,450,2026-08-15
+T0067,Mixer Grinder,Home & Kitchen,Faridabad,2,3800,2026-02-08
+T0068,Basmati Rice 5kg,Groceries,Kolkata,6,650,2026-10-26
+T0069,Sugar 5kg,Groceries,Bengaluru,3,250,2026-01-22
+T0070,Jeans,Clothing,Faridabad,6,1800,2026-04-18
+T0071,Basmati Rice 5kg,Groceries,Chennai,6,650,2026-10-14
+T0072,Cooking Oil 5L,Groceries,Chennai,3,900,2026-04-01
+T0073,Laptop,Electronics,Faridabad,3,52000,2026-07-30
+T0074,Tea Powder 1kg,Groceries,Chennai,3,450,2026-02-25
+T0075,Smartwatch,Electronics,Chennai,2,6500,2026-04-13
+T0076,Jacket,Clothing,Delhi,4,3200,2026-04-25
+T0077,Sugar 5kg,Groceries,Delhi,6,250,2026-05-23
+T0078,Jacket,Clothing,Bengaluru,7,3200,2026-10-02
+T0079,Smartphone,Electronics,Kolkata,3,-1,2026-04-02
+T0080,Jeans,Clothing,Chennai,2,1800,2026-11-02
+T0081,Jacket,Clothing,Kolkata,7,3200,2026-11-07
+T0082,Smartwatch,Electronics,Delhi,2,6500,2026-05-11
+T0083,Mixer Grinder,Home & Kitchen,Chennai,4,3800,2026-07-06
+T0084,Headphones,Electronics,Faridabad,3,2500,2026-03-05
+T0085,Jacket,Clothing,Chennai,7,3200,2026-06-17
+T0086,T-Shirt,Clothing,Faridabad,4,600,2026-08-04
+T0087,Pressure Cooker,Home & Kitchen,Kolkata,5,1900,2026-07-27
+T0088,Headphones,Electronics,Chennai,3,2500,2026-04-18
+T0089,Kurta,Clothing,Faridabad,8,1400,2026-08-15
+T0090,Sugar 5kg,Groceries,Bengaluru,3,250,2026-02-13
+T0091,Jeans,Clothing,Mumbai,4,1800,2026-06-08
+T0092,Cooking Oil 5L,Groceries,Mumbai,1,900,2026-01-24
+T0093,Mixer Grinder,Home & Kitchen,Faridabad,8,3800,2026-08-01
+T0094,Sugar 5kg,Groceries,Mumbai,8,250,2026-07-24
+T0095,Basmati Rice 5kg,Groceries,Mumbai,2,650,2026-08-06
+T0096,Sugar 5kg,Groceries,Mumbai,1,250,2026-10-13
+T0097,Smartwatch,Electronics,Faridabad,2,6500,2026-08-26
+T0098,Kurta,Clothing,Chennai,7,1400,2026-10-08
+T0099,Sugar 5kg,Groceries,Mumbai,8,250,2026-05-13
+T0100,Kurta,Clothing,Chennai,4,1400,2026-05-21
+T0101,Headphones,Electronics,Bengaluru,2,2500,2026-05-20
+T0102,Jeans,Clothing,Mumbai,3,1800,2026-03-19
+T0103,Pressure Cooker,Home & Kitchen,Chennai,4,1900,2026-02-02
+T0104,Water Bottle,Home & Kitchen,Delhi,8,350,2026-08-01
+T0105,Sugar 5kg,Groceries,Faridabad,7,250,2026-10-27
+T0106,Tablet,Electronics,Delhi,4,24000,2026-09-02
+T0107,Jacket,Clothing,Kolkata,7,3200,2026-08-03
+T0108,Sugar 5kg,Groceries,Chennai,4,250,2026-05-20
+T0109,Mixer Grinder,Home & Kitchen,Faridabad,7,3800,2026-06-22
+T0110,Pressure Cooker,Home & Kitchen,Kolkata,8,1900,2026-03-07
+T0111,Smartwatch,Electronics,Faridabad,1,6500,2026-02-12
+T0112,Pressure Cooker,Home & Kitchen,Delhi,8,1900,2026-04-04
+T0113,Kurta,Clothing,Chennai,6,1400,2026-04-19
+T0114,Jacket,Clothing,Chennai,7,3200,2026-05-23
+T0115,Jeans,Clothing,Faridabad,8,1800,2026-01-10
+T0116,Headphones,Electronics,Faridabad,2,2500,2026-02-05
+T0117,Smartphone,Electronics,Delhi,2,18000,2026-04-13
+T0118,Cooking Oil 5L,Groceries,Faridabad,3,900,2026-08-31
+T0119,Tablet,Electronics,Faridabad,2,24000,2026-08-27
+T0120,Jacket,Clothing,Kolkata,3,3200,2026-11-07
+T0121,,Electronics,Kolkata,3,52000,2026-02-25
+T0122,Headphones,Electronics,Faridabad,4,2500,2026-07-23
+T0123,Basmati Rice 5kg,Groceries,Faridabad,4,650,2026-02-22
+T0124,Jeans,Clothing,Kolkata,1,1800,2026-06-27
+T0125,Water Bottle,Home & Kitchen,Faridabad,2,350,2026-09-17
+T0126,Jeans,Clothing,Delhi,7,1800,2026-09-08
+T0127,Water Bottle,Home & Kitchen,Chennai,8,350,2026-03-20
+T0128,Tea Powder 1kg,Groceries,Chennai,8,450,2026-08-27
+T0129,Jacket,Clothing,Bengaluru,4,3200,2026-02-14
+T0130,Pressure Cooker,Home & Kitchen,Kolkata,8,1900,2026-10-19
+T0131,Water Bottle,Home & Kitchen,Bengaluru,1,350,2026-09-11
+T0132,Sugar 5kg,Groceries,Bengaluru,4,250,2026-07-01
+T0133,Jacket,Clothing,Delhi,5,3200,2026-10-12
+T0134,Basmati Rice 5kg,Groceries,Chennai,4,650,2026-07-28
+T0135,Sugar 5kg,Groceries,Delhi,8,250,2026-08-18
+T0136,Headphones,Electronics,Faridabad,2,2500,2026-07-27
+T0137,Tea Powder 1kg,Groceries,Kolkata,6,450,2026-08-31
+T0138,Kurta,Clothing,Faridabad,6,1400,2026-06-30
+T0139,Water Bottle,Home & Kitchen,Mumbai,5,350,2026-05-09
+T0140,Laptop,Electronics,Faridabad,3,52000,2026-03-03
+T0141,Cooking Oil 5L,Groceries,Bengaluru,4,900,2026-09-05
+T0142,Jeans,Clothing,Mumbai,4,1800,2026-06-01
+T0143,T-Shirt,Clothing,Faridabad,5,600,2026-01-08
+T0144,Tea Powder 1kg,Groceries,Kolkata,1,450,2026-01-28
+T0145,T-Shirt,Clothing,Delhi,8,600,2026-02-22
+T0146,Kurta,Clothing,Bengaluru,8,1400,2026-08-14
+T0147,Basmati Rice 5kg,Groceries,Delhi,5,650,2026-09-02
+T0148,Smartwatch,Electronics,Kolkata,4,6500,2026-02-07
+T0149,Laptop,Electronics,Bengaluru,2,52000,2026-10-16
+T0150,Laptop,Electronics,Chennai,1,52000,2026-10-13
+T0151,Sugar 5kg,Groceries,Bengaluru,8,250,2026-08-15
+T0152,Water Bottle,Home & Kitchen,Faridabad,1,350,2026-11-09
+T0153,Laptop,Electronics,Faridabad,2,52000,2026-05-16
+T0154,Laptop,Electronics,Kolkata,2,52000,2026-03-30
+T0155,Laptop,Electronics,Chennai,1,52000,2026-07-29
+T0156,Water Bottle,Home & Kitchen,Bengaluru,1,350,2026-04-29
+T0157,Kurta,Clothing,Bengaluru,2,1400,2026-04-30
+T0158,Sugar 5kg,Groceries,Mumbai,2,250,2026-10-06
+T0159,Tea Powder 1kg,Groceries,Delhi,3,450,2026-02-06
+T0160,Tea Powder 1kg,Groceries,Delhi,5,450,2026-08-13
+T0161,Water Bottle,Home & Kitchen,Kolkata,7,350,2026-05-20
+T0162,Bedsheet Set,Home & Kitchen,Delhi,2,1600,2026-11-03
+T0163,Water Bottle,Home & Kitchen,Delhi,5,350,2026-01-14
+T0164,Basmati Rice 5kg,Groceries,Delhi,5,650,2026-10-23
+T0165,Sugar 5kg,Groceries,Mumbai,8,250,2026-05-23
+T0166,Bedsheet Set,Home & Kitchen,Bengaluru,2,1600,2026-08-29
+T0167,Water Bottle,Home & Kitchen,Mumbai,6,350,2026-02-23
+T0168,Kurta,Clothing,Faridabad,8,1400,2026-05-28
+T0169,Mixer Grinder,Home & Kitchen,Bengaluru,8,3800,2026-02-15
+T0170,Jacket,Clothing,Kolkata,2,3200,2026-07-26
+T0171,Tablet,Electronics,Delhi,4,24000,2026-07-31
+T0172,Tea Powder 1kg,Groceries,Chennai,8,450,2026-11-17
+T0173,Laptop,Electronics,Mumbai,3,52000,2026-10-09
+T0174,Kurta,Clothing,Delhi,8,1400,2026-03-04
+T0175,Cooking Oil 5L,Groceries,Delhi,5,900,2026-10-10
+T0176,Mixer Grinder,Home & Kitchen,Chennai,4,3800,2026-02-28
+T0177,Laptop,Electronics,Kolkata,4,52000,2026-05-30
+T0178,Kurta,Clothing,Mumbai,8,1400,2026-08-30
+T0179,Pressure Cooker,Home & Kitchen,Kolkata,7,1900,2026-04-08
+T0180,Basmati Rice 5kg,Groceries,Bengaluru,5,650,2026-08-01
+T0181,Jeans,Clothing,Kolkata,5,1800,2026-06-02
+T0182,Pressure Cooker,Home & Kitchen,Chennai,8,1900,2026-10-03
+T0183,Jacket,Clothing,Bengaluru,7,3200,2026-08-22
+T0184,Cooking Oil 5L,Groceries,Chennai,7,900,2026-04-30
+T0185,Headphones,Electronics,Chennai,4,2500,2026-07-15
+T0186,Sugar 5kg,Groceries,Kolkata,1,250,2026-03-06
+T0187,Jeans,Clothing,Kolkata,8,1800,2026-02-21
+T0188,Mixer Grinder,Home & Kitchen,Faridabad,3,3800,2026-07-29
+T0189,Basmati Rice 5kg,Groceries,Bengaluru,8,650,2026-05-16
+T0190,Mixer Grinder,Home & Kitchen,Chennai,6,3800,2026-10-01
+T0191,Kurta,Clothing,Delhi,1,1400,2026-11-13
+T0192,Tea Powder 1kg,Groceries,Chennai,4,450,2026-02-16
+T0193,Smartphone,Electronics,Faridabad,4,18000,2026-03-27
+T0194,Jeans,Clothing,Delhi,1,1800,2026-06-16
+T0195,Jacket,Clothing,Mumbai,6,3200,2026-08-09
+T0196,Sugar 5kg,Groceries,Mumbai,3,250,2026-03-29
+T0197,Tablet,Electronics,Faridabad,4,24000,2026-11-14
+T0198,Sugar 5kg,Groceries,Chennai,3,250,2026-04-29
+T0199,Kurta,Clothing,Chennai,5,1400,2026-01-05
+T0200,T-Shirt,Clothing,Bengaluru,2,600,2026-08-15
+T0201,Kurta,Clothing,Bengaluru,0,1400,2026-08-22
+T0202,Sugar 5kg,Groceries,Mumbai,8,250,2026-02-24
+T0203,Water Bottle,Home & Kitchen,Delhi,5,350,2026-06-01
+T0204,Water Bottle,Home & Kitchen,Faridabad,1,350,2026-10-17
+T0205,Tablet,Electronics,Mumbai,4,24000,2026-05-27
+T0206,T-Shirt,Clothing,Bengaluru,4,600,2026-11-14
+T0207,Basmati Rice 5kg,Groceries,Chennai,1,650,2026-06-08
+T0208,Tablet,Electronics,Delhi,3,24000,2026-03-09
+T0209,Jacket,Clothing,Mumbai,7,3200,2026-03-31
+T0210,Tea Powder 1kg,Groceries,Bengaluru,5,450,2026-03-26
+T0211,Water Bottle,Home & Kitchen,Chennai,6,350,2026-02-28
+T0212,Laptop,Electronics,Kolkata,2,52000,2026-07-23
+T0213,Jeans,Clothing,Bengaluru,7,1800,2026-01-08
+T0214,Smartwatch,Electronics,Kolkata,3,6500,2026-05-15
+T0215,Water Bottle,Home & Kitchen,Chennai,2,350,2026-04-30
+T0216,Tablet,Electronics,Mumbai,3,24000,2026-11-09
+T0217,Smartwatch,Electronics,Delhi,3,6500,2026-07-29
+T0218,Basmati Rice 5kg,Groceries,Chennai,1,650,2026-06-05
+T0219,Smartphone,Electronics,Mumbai,2,18000,2026-10-03
+T0220,Bedsheet Set,Home & Kitchen,Chennai,6,1600,2026-10-04
+T0221,Sugar 5kg,Groceries,Kolkata,2,250,2026-09-08
+T0222,Water Bottle,Home & Kitchen,Mumbai,1,350,2026-07-09
+T0223,Bedsheet Set,Home & Kitchen,Delhi,4,1600,2026-07-05
+T0224,Jacket,Clothing,Bengaluru,1,3200,2026-07-23
+T0225,Basmati Rice 5kg,Groceries,Faridabad,8,650,2026-02-16
+T0226,Basmati Rice 5kg,Groceries,Mumbai,1,650,2026-06-20
+T0227,Cooking Oil 5L,Groceries,Mumbai,2,900,2026-10-11
+T0228,Cooking Oil 5L,Groceries,Kolkata,6,900,2026-03-17
+T0229,Headphones,Electronics,Kolkata,2,2500,2026-03-08
+T0230,T-Shirt,Clothing,Mumbai,2,600,2026-01-14
+T0231,Headphones,Electronics,Bengaluru,2,2500,2026-10-29
+T0232,Laptop,Electronics,Mumbai,3,52000,2026-01-27
+T0233,Mixer Grinder,Home & Kitchen,Chennai,2,3800,2026-09-01
+T0234,Jeans,Clothing,Mumbai,8,1800,2026-09-15
+T0235,Tablet,Electronics,Faridabad,3,24000,2026-08-23
+T0236,Smartphone,Electronics,Chennai,4,18000,2026-07-25
+T0237,Smartwatch,Electronics,Delhi,4,6500,2026-02-07
+T0238,T-Shirt,Clothing,Bengaluru,2,600,2026-03-06
+T0239,Kurta,Clothing,Kolkata,5,1400,2026-08-21
+T0240,Mixer Grinder,Home & Kitchen,Faridabad,2,3800,2026-10-10
+T0241,Sugar 5kg,Groceries,Chennai,8,250,2026-04-27
+T0242,Kurta,Clothing,Faridabad,7,1400,2026-08-01
+T0243,Headphones,Electronics,Faridabad,4,2500,2026-06-10
+T0244,Jacket,Clothing,Delhi,3,3200,2026-08-31
+T0245,Smartphone,Electronics,Delhi,1,18000,2026-08-10
+T0246,T-Shirt,Clothing,Kolkata,1,600,2026-10-28
+T0247,Jeans,Clothing,Faridabad,7,1800,2026-07-01
+T0248,Mixer Grinder,Home & Kitchen,Bengaluru,5,3800,2026-11-04
+T0249,Jeans,Clothing,Faridabad,4,1800,2026-03-21
+T0250,Pressure Cooker,Home & Kitchen,Kolkata,2,1900,2026-06-29
+T0251,Jeans,Clothing,Mumbai,5,1800,2026-10-21
+T0252,Mixer Grinder,Home & Kitchen,Mumbai,5,3800,2026-01-15
+T0253,Jacket,Clothing,Delhi,6,3200,2026-06-29
+T0254,Cooking Oil 5L,Groceries,Mumbai,7,900,2026-02-05
+T0255,Smartphone,Electronics,Chennai,2,18000,2026-07-12
+T0256,Water Bottle,Home & Kitchen,Bengaluru,3,350,2026-07-09
+T0257,Jeans,Clothing,Mumbai,1,1800,2026-03-21
+T0258,Smartphone,Electronics,Faridabad,3,18000,2026-08-15
+T0259,Bedsheet Set,Home & Kitchen,Bengaluru,8,1600,2026-08-01
+T0260,Basmati Rice 5kg,Groceries,Delhi,6,650,2026-08-09
+T0261,Kurta,Clothing,Mumbai,5,1400,2026-01-24
+T0262,Mixer Grinder,Home & Kitchen,Bengaluru,1,3800,2026-04-15
+T0263,Cooking Oil 5L,Groceries,Bengaluru,5,900,2026-05-29
+T0264,Smartphone,Electronics,Mumbai,4,18000,2026-08-09
+T0265,Sugar 5kg,Groceries,Kolkata,4,250,2026-09-14
+T0266,Jeans,Clothing,Chennai,7,1800,2026-01-22
+T0267,Smartwatch,Electronics,Kolkata,1,6500,2026-06-10
+T0268,Bedsheet Set,Home & Kitchen,Delhi,7,1600,2026-05-29
+T0269,Mixer Grinder,Home & Kitchen,Kolkata,6,3800,2026-03-29
+T0270,Water Bottle,Home & Kitchen,Delhi,2,350,2026-08-12
+T0271,Sugar 5kg,Groceries,Delhi,7,250,2026-09-26
+T0272,Water Bottle,Home & Kitchen,Bengaluru,6,350,2026-04-24
+T0273,Basmati Rice 5kg,Groceries,Kolkata,2,650,2026-09-29
+T0274,Tea Powder 1kg,Groceries,Mumbai,6,450,2026-03-17
+T0275,Laptop,Electronics,Mumbai,3,52000,2026-04-12
+T0276,Basmati Rice 5kg,Groceries,Chennai,3,650,2026-09-10
+T0277,Water Bottle,Home & Kitchen,Chennai,6,350,2026-03-19
+T0278,Smartwatch,Electronics,Bengaluru,4,6500,2026-06-05
+T0279,Headphones,Electronics,Chennai,1,2500,2026-06-08
+T0280,Mixer Grinder,Home & Kitchen,Bengaluru,1,3800,2026-07-08
+T0281,Smartphone,Electronics,Kolkata,4,18000,2026-08-25
+T0282,Smartwatch,Electronics,Kolkata,2,6500,2026-06-14
+T0283,Pressure Cooker,Home & Kitchen,Delhi,1,1900,2026-08-19
+T0284,Jeans,Clothing,Mumbai,3,1800,2026-01-21
+T0285,Bedsheet Set,Home & Kitchen,Bengaluru,3,1600,2026-07-06
+T0286,Kurta,Clothing,Faridabad,7,1400,2026-06-23
+T0287,Headphones,Electronics,Delhi,1,2500,2026-06-18
+T0288,Water Bottle,Home & Kitchen,Mumbai,5,350,2026-11-05
+T0289,Jeans,Clothing,Bengaluru,3,1800,2026-06-29
+T0290,Pressure Cooker,Home & Kitchen,Kolkata,2,1900,2026-06-08
+T0291,Water Bottle,Home & Kitchen,Delhi,3,350,2026-09-27
+T0292,Water Bottle,Home & Kitchen,Bengaluru,1,350,2026-07-05
+T0293,Cooking Oil 5L,Groceries,Mumbai,6,900,2026-09-06
+T0294,Cooking Oil 5L,Groceries,Bengaluru,3,900,2026-02-09
+T0295,Tablet,Electronics,Kolkata,1,24000,2026-06-22
+T0296,Sugar 5kg,Groceries,Mumbai,3,250,2026-03-25
+T0297,Sugar 5kg,Groceries,Bengaluru,1,250,2026-07-30
+T0298,Sugar 5kg,Groceries,Mumbai,5,250,2026-08-18
+T0299,Tea Powder 1kg,Groceries,Bengaluru,8,450,2026-04-10
+T0300,Bedsheet Set,Home & Kitchen,Kolkata,5,1600,2026-07-15
