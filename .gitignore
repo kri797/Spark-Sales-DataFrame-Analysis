@@ -1,0 +1,13 @@
+target/
+project/target/
+.bsp/
+.metals/
+.idea/
+.DS_Store
+EOFcat > .gitignore <<'EOF'
+target/
+project/target/
+.bsp/
+.metals/
+.idea/
+.DS_Store
